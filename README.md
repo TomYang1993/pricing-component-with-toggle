@@ -23,8 +23,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [GitHub Repository](https://github.com/yourusername/pricing-component-with-toggle)
-- Live Site URL: [Live Site](https://yourusername.github.io/pricing-component-with-toggle)
+- Solution URL: [GitHub Repository](https://github.com/TomYang1993/pricing-component-with-toggle)
+- Live Site URL: [Live Site](https://pricing-component-with-toggle-nu-five.vercel.app/)
 
 ## My process
 
@@ -61,5 +61,4 @@ toggle.addEventListener('change', () => {
 
 ## Author
 
-- Website - [Tom Yang](https://www.tomyang.com)
-- Frontend Mentor - [@tomyang](https://www.frontendmentor.io/profile/tomyang)
+- Frontend Mentor - [@TomYang1993](https://www.frontendmentor.io/profile/TomYang1993)
